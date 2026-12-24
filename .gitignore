@@ -1,0 +1,10 @@
+.env
+cover.out
+cover.html
+/bin/
+.idea/
+.vscode/
+*.mp4
+*.mov
+*.xlsx
+/gen/

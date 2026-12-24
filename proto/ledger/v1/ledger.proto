@@ -4,7 +4,7 @@ package ledger.v1;
 
 option go_package = "expense-tracker/gen/ledger/v1;ledgerv1";
 
-
+service LedgerService {
   rpc CreateTransaction(CreateTransactionRequest) returns (Transaction);
   rpc ListTransactions(ListTransactionsRequest) returns (ListTransactionsResponse);
   rpc UpsertBudget(UpsertBudgetRequest) returns (Budget);

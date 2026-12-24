@@ -1,0 +1,6 @@
+.git
+.env
+cover.out
+cover.html
+gen/
+googlesheets/
